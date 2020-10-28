@@ -12,7 +12,9 @@ En effet, le but est que la personne n'ait rien à faire pour allumer l'écran, 
 
 Pour l'instant, il n'est pas possible de passer des appels depuis la KIT_Box, mais seulement d'en recevoir. Cela viendra dans une future version, à l'aide d'une simple télécommande.
 
-
+Tous les éléments pour réaliser votre KIT_Box (matériel, fichiers 3D du boitier, instructions de montage, fichiers et instructions d'installation logicielle) sont disponibles dans la page principale du Git : 
+https://github.com/Methyx/Visioconf-rence-pour-EHPAD
+Cette page constitue une guide d'utilisation.
 
 ## **1) Installation**
 
