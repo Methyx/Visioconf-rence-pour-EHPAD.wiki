@@ -14,6 +14,7 @@ Pour l'instant, il n'est pas possible de passer des appels depuis la KIT_Box, ma
 
 Tous les éléments pour réaliser votre KIT_Box (matériel, fichiers 3D du boitier, instructions de montage, fichiers et instructions d'installation logicielle) sont disponibles dans la page principale du Git : 
 https://github.com/Methyx/Visioconf-rence-pour-EHPAD
+
 Cette page constitue une guide d'utilisation.
 
 ## **1) Installation**
